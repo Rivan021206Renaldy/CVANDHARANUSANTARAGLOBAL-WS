@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Website Responsif Tailwind</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="CSS/style.css">
+</head>
+<body class="min-h-screen flex flex-col bg-black text-white">
+  <!-- Header -->
+  <header class="w-full bg-transparent fixed top-0 left-0 z-10">
+    <div class="flex flex-row items-center justify-between w-full py-4 px-4 md:px-8 relative">
+      <!-- Logo kiri -->
+      <div class="flex items-center gap-2 mb-2">
+        
+        <img src="IMG/Logo-ANG/LOGO-CV-ANG-horizontal-2-2048x404.png" alt="Logo" class="h-10 w-auto">
+      </div>
+      <!-- Navbar Mobile & Desktop di tengah -->
+      <nav class="hidden lg:flex absolute left-1/2 top-1/2 transform -translate-x-1/2 -translate-y-1/2">
+        <ul class="flex gap-6 lg:gap-8 text-base font-medium">
+          <li><a href="#" class="text-white hover:text-blue-400 transition">Home</a></li>
+          <li><a href="Pages/product.html" class="text-white hover:text-blue-400 transition">Product</a></li>
+          <li><a href="Pages/shipping-procedure.html" class="text-white hover:text-blue-400 transition">Shipping Procedure</a></li>
+          <li><a href="Pages/company-profile.html" class="text-white hover:text-blue-400 transition">Company Profile</a></li>
+        </ul>
+      </nav>
+      <!-- Hamburger Mobile kanan -->
+      <button class="lg:hidden flex items-center text-white mt-2" id="menu-btn" aria-label="Buka menu">
+        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" class="w-8 h-8">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+        </svg>
+      </button>
+    </div>
+    <!-- Mobile Menu -->
+    <div class="lg:hidden flex justify-center" id="mobile-menu" style="display:none;">
+      <ul class="flex flex-col gap-4 px-4 pb-4 text-base font-medium bg-black bg-opacity-90 shadow items-center">
+        <li><a href="Pages/home.html" class="text-white hover:text-blue-400 transition">Home</a></li>
+        <li><a href="Pages/product.html" class="text-white hover:text-blue-400 transition">Product</a></li>
+        <li><a href="Pages/shipping-procedure.html" class="text-white hover:text-blue-400 transition">Shipping Procedure</a></li>
+        <li><a href="Pages/company-profile.html" class="text-white hover:text-blue-400 transition">Company Profile</a></li>
+      </ul>
+    </div>
+    <script src="JS/script.js"></script>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="w-full h-screen flex items-center justify-center relative"
+    style="background-image: url('IMG/Object HouseBlends/Background/Background-new-web.jpg'); background-size: cover; background-position: center;">
+    <img src="IMG/Object HouseBlends/Background/element-bakcground-black-animation.png" alt="Dekorasi Background" class="element-bg-hero" />
+    <div class="flex flex-col gap-6 items-start w-full h-full justify-center px-4 md:px-8 hero-content" style="padding-top: 80px;">
+      <!-- Teks Hero dihapus sesuai permintaan -->
+    </div>
+  </section>
+
+  <!-- Section Tambahan: Tentang Kami -->
+  <section class="w-full min-h-screen flex flex-col gap-8 justify-center items-center bg-black px-4 md:px-8">
+    <h2 class="text-2xl sm:text-3xl font-bold text-white mb-2 sm:mb-4">Tentang Kami</h2>
+    <p class="text-base sm:text-lg text-gray-200 max-w-2xl text-center">
+      ANG Website adalah platform yang menyediakan berbagai produk berkualitas dengan pelayanan terbaik. Kami berkomitmen untuk memberikan pengalaman belanja yang nyaman dan responsif untuk semua pelanggan.
+    </p>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 mt-6 md:mt-8 w-full max-w-5xl">
+      <div class="flex flex-col items-center">
+        <span class="text-blue-400 text-3xl sm:text-4xl font-bold mb-1 sm:mb-2 block">10+</span>
+        <span class="text-gray-200 text-base sm:text-lg">Tahun Pengalaman</span>
+      </div>
+      <div class="flex flex-col items-center">
+        <span class="text-blue-400 text-3xl sm:text-4xl font-bold mb-1 sm:mb-2 block">1000+</span>
+        <span class="text-gray-200 text-base sm:text-lg">Pelanggan Puas</span>
+      </div>
+      <div class="flex flex-col items-center">
+        <span class="text-blue-400 text-3xl sm:text-4xl font-bold mb-1 sm:mb-2 block">50+</span>
+        <span class="text-gray-200 text-base sm:text-lg">Produk Unggulan</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section Produk Unggulan -->
+  <section class="w-full min-h-screen flex flex-col gap-8 justify-center items-center bg-black px-4 md:px-8">
+    <h2 class="text-2xl sm:text-3xl font-bold text-white mb-2 sm:mb-4">Produk Unggulan</h2>
+    <ul class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 md:gap-8 w-full max-w-5xl">
+      <li class="flex flex-col items-center">
+        <span class="font-semibold text-lg text-white mb-2 block">House Blend Coffee</span>
+        <span class="text-gray-200 text-base">Kopi racikan khas dengan cita rasa premium.</span>
+      </li>
+      <li class="flex flex-col items-center">
+        <span class="font-semibold text-lg text-white mb-2 block">Single Origin</span>
+        <span class="text-gray-200 text-base">Kopi dari satu daerah dengan karakter unik.</span>
+      </li>
+      <li class="flex flex-col items-center">
+        <span class="font-semibold text-lg text-white mb-2 block">Sayuran Segar</span>
+        <span class="text-gray-200 text-base">Sayuran organik langsung dari petani lokal.</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Section Testimoni Pelanggan -->
+  <section class="w-full min-h-screen flex flex-col gap-8 justify-center items-center bg-black px-4 md:px-8">
+    <h2 class="text-2xl sm:text-3xl font-bold text-white mb-2 sm:mb-4">Testimoni Pelanggan</h2>
+    <ul class="grid grid-cols-1 md:grid-cols-3 gap-6 md:gap-8 w-full max-w-5xl">
+      <li class="flex flex-col items-center">
+        <p class="text-gray-200 text-base italic mb-2 text-center">"Pelayanan sangat ramah dan produk berkualitas!"</p>
+        <span class="font-semibold text-blue-400">- Rina, Jakarta</span>
+      </li>
+      <li class="flex flex-col items-center">
+        <p class="text-gray-200 text-base italic mb-2 text-center">"Pengiriman cepat, produk segar dan enak."</p>
+        <span class="font-semibold text-blue-400">- Budi, Bandung</span>
+      </li>
+      <li class="flex flex-col items-center">
+        <p class="text-gray-200 text-base italic mb-2 text-center">"Sangat puas belanja di ANG Website!"</p>
+        <span class="font-semibold text-blue-400">- Sari, Surabaya</span>
+      </li>
+    </ul>
+  </section>
+
+  <!-- Section Kontak & Lokasi -->
+  <section class="w-full min-h-screen flex flex-col gap-8 justify-center items-center bg-black px-4 md:px-8">
+    <h2 class="text-2xl sm:text-3xl font-bold text-white mb-2 sm:mb-4">Kontak & Lokasi</h2>
+    <div class="flex flex-col md:flex-row gap-8 w-full max-w-5xl">
+      <div class="flex-1 flex flex-col gap-2 items-center">
+        <span class="font-semibold text-lg text-white">Hubungi Kami</span>
+        <span class="text-gray-200 text-base">Email: info@angwebsite.com</span>
+        <span class="text-gray-200 text-base">Telepon: 0812-3456-7890</span>
+      </div>
+      <div class="flex-1 flex flex-col gap-2 items-center">
+        <span class="font-semibold text-lg text-white">Lokasi Toko</span>
+        <span class="text-gray-200 text-base">Jl. Kopi No. 123, Jakarta</span>
+        <span class="text-gray-200 text-base">Buka: Senin - Sabtu, 08.00 - 17.00</span>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
